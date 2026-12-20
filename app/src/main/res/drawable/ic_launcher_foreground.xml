@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Viewfinder corner brackets (kept within 66x66 safe zone: x/y 26..82) -->
+    <!-- Top-left -->
+    <path
+        android:pathData="M30,42 L30,34 Q30,30 34,30 L42,30"
+        android:strokeWidth="4.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Top-right -->
+    <path
+        android:pathData="M66,30 L74,30 Q78,30 78,34 L78,42"
+        android:strokeWidth="4.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Bottom-left -->
+    <path
+        android:pathData="M30,66 L30,74 Q30,78 34,78 L42,78"
+        android:strokeWidth="4.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Bottom-right -->
+    <path
+        android:pathData="M66,78 L74,78 Q78,78 78,74 L78,66"
+        android:strokeWidth="4.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Barcode bars inside the viewfinder -->
+    <path android:fillColor="#FFFFFF" android:pathData="M39,40h3.5v28h-3.5z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M45.5,40h2v28h-2z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M50.5,40h4.5v28h-4.5z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M58,40h2v28h-2z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M63,40h5.5v28h-5.5z" />
+
+    <!-- Glowing scan beam -->
+    <path
+        android:fillColor="#5EFFD6"
+        android:pathData="M34,52.2h40a1.8,1.8 0 0,1 0,3.6h-40a1.8,1.8 0 0,1 0,-3.6z" />
+</vector>
